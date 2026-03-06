@@ -1,0 +1,49 @@
+# Build and cache directories
+Cobblemon-Ranked-main/build/
+Cobblemon-Ranked-main/.gradle/
+Cobblemon-Ranked-main/.idea/
+Cobblemon-Ranked-main/out/
+.idea/
+exportToHTML/
+
+# IDE
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Node modules
+node_modules/
+npm-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Database
+*.db
+*.sqlite
+
+# Runtime
+run/
+logs/
